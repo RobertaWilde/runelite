@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid82176",
+  "B": "/home/dev/feedback/uid82176",
+  "sha": "2dde5cda43fb4e8db74219bd350431311fced697",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "runelite",
+    "repo": "runelite",
+    "sha": "2dde5cda43fb4e8db74219bd350431311fced697"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "runelite",
+    "cloneUrl": "https://github.com/RobertaWilde/runelite.git"
+  },
+  "at": "2026-12-11T20:53:51.624Z"
+}
